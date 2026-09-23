@@ -1,0 +1,16 @@
+class Solution {
+    public int countSeniors(String[] details) {
+        int count = 0;
+        
+        for (String passenger : details) {
+            int ageTens = passenger.charAt(11) - '0';
+            int ageOnes = passenger.charAt(12) - '0';
+            int age = (ageTens * 10) + ageOnes;
+            if (age > 60) {
+                count++;
+            }
+        }
+        
+        return count;
+    }
+}
